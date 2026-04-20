@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1776081828 source:c:\users\wikto\desktop\prog\prog\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+
